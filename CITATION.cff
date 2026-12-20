@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "PQC cryptanalysis experiments: reproducible experiments on the concrete security of post-quantum cryptography"
+message: "If you use these experiments or their results, please cite them with this metadata."
+type: software
+authors:
+  - name: "I-314"
+    website: "https://i-314.com"
+repository-code: "https://github.com/314-ia/pqc-cryptanalysis-experiments"
+url: "https://i-314.com/open-source.html#pqc-cryptanalysis-experiments"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-13"
+doi: "10.5281/zenodo.25140876"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25140876"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25140877"
+    description: "Version 1.0.0"
+keywords:
+  - "post-quantum cryptography"
+  - "cryptanalysis"
+  - "lattice reduction"
+  - "LWE"
+  - "uSVP"
+  - "BKZ"
+  - "ML-KEM"
+  - "reproducible research"
