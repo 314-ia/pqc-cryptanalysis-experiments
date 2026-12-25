@@ -41,6 +41,8 @@ Published by the research division of [I-314](https://i-314.com), which works on
 cybersecurity. Related open work: [Q-MONITOR-314](https://qmonitor.i-314.com), an observatory of post-quantum key
 exchange on institutional websites ([code](https://github.com/314-ia/q-monitor-314)), and the
 [I-314 open-source page](https://i-314.com/open-source.html#pqc-cryptanalysis-experiments).
+Background on the schemes: [What is post-quantum cryptography?](https://i-314.com/post-quantum-cryptography.html).
+Hands-on labs on lattices and LWE: [Q-LAB-314](https://i-314.com/q-lab.html).
 
 ## License
 
